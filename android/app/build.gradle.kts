@@ -134,7 +134,7 @@ dependencies {
     // One version for every Compose artefact, which is what the bill of
     // materials is for: the compiler and the runtime disagreeing is a class of
     // failure that reports itself as a missing method at runtime.
-    val compose = platform("androidx.compose:compose-bom:2026.09.00")
+    val compose = platform("androidx.compose:compose-bom:2026.11.01")
     implementation(compose)
     androidTestImplementation(compose)
 
@@ -146,7 +146,7 @@ dependencies {
     // rather than `api`, which is right: the app module should name what it
     // compiles against rather than inherit it, and the version is copied
     // rather than inferred so a bump in one is a decision in the other.
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 
     // The turn a schedule runs is a WorkManager job: it must outlive the
     // process the screen would cancel it with (#600). The version is copied
