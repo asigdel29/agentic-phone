@@ -102,7 +102,7 @@ Nothing. The application links this repository's own core and Apple's frameworks
 | combine | 4.6.7 | MIT |
 | compact_str | 0.9.1 | MIT |
 | console | 0.16.4 | MIT |
-| cookie | 0.18.1 | MIT OR Apache-2.0 |
+| cookie | 0.18.3 | MIT OR Apache-2.0 |
 | cookie_store | 0.22.1 | MIT OR Apache-2.0 |
 | cpufeatures | 0.2.17 | MIT OR Apache-2.0 |
 | cpufeatures | 0.3.0 | MIT OR Apache-2.0 |
