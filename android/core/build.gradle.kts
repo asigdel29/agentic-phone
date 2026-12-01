@@ -73,7 +73,7 @@ dependencies {
     // is a decision rather than a default, so `buildJsonObject` is the honest
     // shape and the plugin would be a version to keep in step with AGP for
     // nothing.
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 
     // A cold Flow is the seam a model's answer arrives through: nothing is
     // requested until something collects, cancelling the collector cancels the
